@@ -1,0 +1,1 @@
+{"$schema":"https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json","metadata":{"type":"DataBuildToolJob","displayName":"Synthetic Git ZIP Added Probe","description":"Synthetic dbt fixture. Do not execute."},"config":{"version":"2.0","logicalId":"b021ff1d-ef84-4ed6-b568-09f460cf9b66"}}

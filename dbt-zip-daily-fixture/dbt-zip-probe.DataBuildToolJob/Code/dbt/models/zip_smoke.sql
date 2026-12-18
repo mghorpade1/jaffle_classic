@@ -1,1 +1,1 @@
-select 2 as zip_smoke
+select 1 as zip_smoke
