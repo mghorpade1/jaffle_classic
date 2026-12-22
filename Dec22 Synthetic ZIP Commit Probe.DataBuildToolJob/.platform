@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataBuildToolJob",
+    "displayName": "Dec22 Synthetic ZIP Commit Probe",
+    "description": "Synthetic dbt ZIP Commit to Git test. Do not execute."
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "5a9f8af6-ca7d-b15f-45a4-f0cad8f956c2"
+  }
+}
